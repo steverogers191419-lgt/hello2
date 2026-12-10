@@ -2,7 +2,6 @@ services:
   - type: web
     name: veriquest-api
     runtime: python
-    plan: free
     rootDir: veriquest_backend/veriquest_backend
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn "app:create_app()" --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:$PORT
@@ -22,10 +21,10 @@ services:
         generateValue: true
       - key: VERIQUEST_RADAR_SECRET
         generateValue: true
-
   - type: web
     name: veriquest-web
     runtime: static
+    rootDir: untitled
     buildCommand: npm install --legacy-peer-deps && npm run build
     staticPublishPath: dist
     envVars:
