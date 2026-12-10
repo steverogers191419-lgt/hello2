@@ -34,7 +34,7 @@ services:
     routes:
       - type: rewrite
         source: /api/*
-        destination: https://veriquest-api-vvoj.onrender.com/api/*
+        destination: https://veriquest-api-vvoj-nadi.onrender.com/api/*
       - type: rewrite
         source: /*
         destination: /index.html
