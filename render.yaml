@@ -21,12 +21,6 @@ services:
         generateValue: true
       - key: VERIQUEST_RADAR_SECRET
         generateValue: true
-  - type: web
-    name: veriquest-web
-    runtime: static
-    rootDir: untitled
-    buildCommand: npm install --legacy-peer-deps && npm run build
-    staticPublishPath: dist
     envVars:
       - key: NODE_VERSION
         value: 22.12.0
